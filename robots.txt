@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://big36luke-lab.github.io/tutto-in-tre-minuti/sitemap.xml
