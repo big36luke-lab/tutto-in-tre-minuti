@@ -2,14 +2,14 @@
 <rss version="2.0"><channel>
 <title>Tutto in tre minuti</title>
 <link>https://big36luke-lab.github.io/tutto-in-tre-minuti/</link>
-<description>Lezioni in 3 minuti per il liceo: matematica, fisica, Divina Commedia, letteratura, calcolo mentale e curiosità.</description>
+<description>322 video in 16 playlist: lezioni in 3 minuti di matematica, disequazioni, sistemi e fisica, i 100 canti della Divina Commedia, I Promessi Sposi e Odissea, calcolo lampo, curiosità, Shorts, E se…?, classifiche, invenzioni nate in guerra e ricette rapide e sfiziose con le dosi.</description>
 <language>it-IT</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:30:00 +0000</lastBuildDate>
 <item>
 <title>Pagine per argomento: materie e livelli | Tutto in tre minuti</title>
 <link>https://big36luke-lab.github.io/tutto-in-tre-minuti/argomenti.html</link>
 <guid>https://big36luke-lab.github.io/tutto-in-tre-minuti/argomenti.html</guid>
-<description>Video di Tutto in tre minuti per materia e livello: matematica, fisica, letteratura, curiosità, Shorts.</description>
+<description>322 video in 16 playlist per argomento: matematica, disequazioni, sistemi, fisica, Divina Commedia, letteratura, calcolo lampo, curiosità, Shorts, E se…?, classifiche, Nate in guerra e ricette rapide e sfiziose.</description>
 </item>
 <item>
 <title>Calcolo lampo — Trucchi e scorciatoie in 3 minuti | Tutto in tre minuti</title>
@@ -54,10 +54,10 @@
 <description>Fisica in 3 minuti: moto, leggi di Newton, energia, gravitazione e calore spiegati in modo chiaro con esempi guidati.</description>
 </item>
 <item>
-<title>Tutto in tre minuti — Lezioni in 3 minuti: matematica, disequazioni, sistemi, fisica, Divina Commedia, letteratura</title>
+<title>Tutto in tre minuti — Lezioni, letteratura, curiosità, Shorts e ricette in pochi minuti</title>
 <link>https://big36luke-lab.github.io/tutto-in-tre-minuti/</link>
 <guid>https://big36luke-lab.github.io/tutto-in-tre-minuti/</guid>
-<description>280 video in 15 playlist: lezioni in 3 minuti per il liceo di matematica, disequazioni, sistemi e fisica, riassunto dei 100 canti della Divina Commedia, letteratura, calcolo mentale, curiosità e Shorts.</description>
+<description>322 video in 16 playlist: lezioni in 3 minuti di matematica, disequazioni, sistemi e fisica, i 100 canti della Divina Commedia, I Promessi Sposi e Odissea, calcolo lampo, curiosità, Shorts, E se…?, classifiche, invenzioni nate in guerra e ricette rapide e sfiziose con le dosi.</description>
 </item>
 <item>
 <title>Letteratura in 3 minuti: I Promessi Sposi e Odissea | Tutto in tre minuti</title>
@@ -88,5 +88,11 @@
 <link>https://big36luke-lab.github.io/tutto-in-tre-minuti/sistemi.html</link>
 <guid>https://big36luke-lab.github.io/tutto-in-tre-minuti/sistemi.html</guid>
 <description>Tutti i sistemi spiegati in 3 minuti ciascuno: lineari, metodo di Cramer, determinati indeterminati impossibili, secondo grado, simmetrici, valori assoluti, esponenziali, logaritmici e problemi.</description>
+</item>
+<item>
+<title>Ricette rapide e sfiziose: videoricette con le dosi | Tutto in tre minuti</title>
+<link>https://big36luke-lab.github.io/tutto-in-tre-minuti/ricette.html</link>
+<guid>https://big36luke-lab.github.io/tutto-in-tre-minuti/ricette.html</guid>
+<description>9 videoricette rapide e sfiziose di circa un minuto con le dosi in descrizione: bruschette con salsiccia e stracchino, ’nduja e stracciatella, salmone e robiola e altre varianti.</description>
 </item>
 </channel></rss>
